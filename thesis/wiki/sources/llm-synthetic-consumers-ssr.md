@@ -29,7 +29,7 @@ LLMs can serve as valid synthetic consumers for purchase-intent concept testing 
 
 ## Connections
 
-- Hunar conduit: voice/WhatsApp conversational channel could run synthetic consumer testing at cents per concept vs lakhs for panels — a monetization angle on the conduit + interaction data (see intelligence-inversion).
-- Indian SMB angle: small brands can't afford panels; synthetic concept testing in vernacular = productizable demand-validation for the SMB segment (see smb-needs-comparative, smb-ai-capability-gap).
-- Method generalizes beyond surveys: any pipeline that needs a score/distribution from an LLM should elicit text + map via anchors, not ask for numbers. Same family as structured-output fixes (see weight-space-programming / llm-wiki).
+- Hunar conduit: voice/WhatsApp conversational channel could run synthetic consumer testing at cents per concept vs lakhs for panels — a monetization angle on the conduit + interaction data (see `concepts/intelligence-inversion`).
+- Indian SMB angle: small brands can't afford panels; synthetic concept testing in vernacular = productizable demand-validation for the SMB segment (see `sources/smb-needs-comparative`, `sources/smb-ai-capability-gap`).
+- Method generalizes beyond surveys: any pipeline that needs a score/distribution from an LLM should elicit text + map via anchors, not ask for numbers. Same family as structured-output fixes (see `concepts/weight-space-programming`, `concepts/llm-wiki`).
 - Epistemics: "looks realistic" ≠ signal. Validation must test RANKING correlation against ground truth, not distributional similarity alone.

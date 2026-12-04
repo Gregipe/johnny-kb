@@ -10,7 +10,7 @@ The thesis that India's AI win condition is mass adoption of commoditised intell
 
 1. It independently confirms the application-layer thesis: value accrues to those who apply cheap intelligence to expensive problems, not to model inventors. Hunar sits precisely in the report's adopters layer (banks, healthcare, consumer discretionary). (2026-11-23)
 2. The report's flagship case — an Indian bank's AI collections system speaking to customers in their own language, optimising channel/time/tone, materially better recoveries with an unchanged team — is a Hunar-shaped product already live in the wild. Proof of demand for vernacular AI on existing workflows. (2026-11-23)
-3. The SMB adoption gap (23% vs 43% US) + MSME credit gap (~25% of demand) + "price-sensitive market needs a crystal-clear business case" = the exact pain Hunar's ₹2/min economics addresses. (2026-11-23)
+3. The firm adoption gap (23% India vs 43% US, DB's "usage ≠ productivity" risk) + MSME credit gap (~25% of demand) + "price-sensitive market needs a crystal-clear business case" = the exact pain Hunar's ₹2/min economics addresses. (2026-11-23)
 4. Portfolio angle: India as anti-AI diversifier — near-zero Nifty IT correlation to Nasdaq, 19× vs 40× P/E — supports index exposure in Greg's book as a hedge to AI concentration. (2026-11-23)
 5. Sovereignty angle: a model can be banned without warning by the US; India's local lightweight models + "whole world's data in India" posture create a trust/governance moat that frontier labs can't claim. (2026-11-23)
 

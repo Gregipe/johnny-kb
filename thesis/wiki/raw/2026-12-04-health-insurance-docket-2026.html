@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Insurance in India — Research Docket (Dec 2026)</title>
+<style>
+  :root {
+    --accent: #0f766e;
+    --accent-soft: #ccfbf1;
+    --bg: #fbfaf7;
+    --card: #ffffff;
+    --ink: #1c1917;
+    --ink-soft: #57534e;
+    --line: #e7e5e4;
+    --quote-bg: #f5f5f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --accent: #2dd4bf;
+      --accent-soft: #134e4a;
+      --bg: #0f0e0d;
+      --card: #1c1917;
+      --ink: #e7e5e4;
+      --ink-soft: #a8a29e;
+      --line: #292524;
+      --quote-bg: #1c1917;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 96px; }
+  header.dock {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+  }
+  header.dock .kicker {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  header.dock h1 { font-size: 32px; line-height: 1.25; margin: 8px 0 10px; }
+  header.dock p { color: var(--ink-soft); margin: 0; }
+  nav.toc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 24px;
+    margin: 0 0 40px;
+  }
+  nav.toc summary { cursor: pointer; font-weight: 700; color: var(--accent); }
+  nav.toc ol { margin: 10px 0 0 20px; padding: 0; columns: 2; column-gap: 32px; }
+  nav.toc li { margin: 3px 0; break-inside: avoid; }
+  nav.toc a { color: var(--ink); text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); }
+  h2 {
+    font-size: 24px;
+    margin: 48px 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 19px; margin: 28px 0 10px; }
+  h4 { font-size: 16px; margin: 22px 0 8px; color: var(--accent); }
+  p { margin: 12px 0; }
+  a { color: var(--accent); }
+  blockquote {
+    margin: 18px 0;
+    padding: 14px 18px;
+    background: var(--quote-bg);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    color: var(--ink-soft);
+  }
+  blockquote p { margin: 6px 0; }
+  blockquote strong { color: var(--ink); }
+  code {
+    font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--accent-soft);
+    color: var(--ink);
+    padding: 1px 6px;
+    border-radius: 5px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+    background: var(--card);
+    font-size: 14.5px;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: 8px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--accent-soft); font-weight: 700; }
+  tr:nth-child(even) td { background: rgba(127,127,127,.04); }
+  ul, ol { padding-left: 24px; }
+  li { margin: 5px 0; }
+  hr { border: none; border-top: 1px solid var(--line); margin: 36px 0; }
+  @media print {
+    nav.toc { display: none; }
+    body { font-size: 12.5px; }
+    .wrap { padding: 0; max-width: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="dock">
+  <div class="kicker">Research Docket · Dec 2026</div>
+  <h1>Health Insurance in India</h1>
+  <p>What Indians on Reddit are actually saying, and what the market data says —
+  2,906 posts (2024 + 2026) · 1,382 comments mined · stats cited to source</p>
+</header>
+<nav class="toc"><details open><summary>Contents</summary><ol><li><a href="#0-tl-dr-the-12-things-that-matter">0. TL;DR — the 12 things that matter</a></li>
+<li><a href="#1-method-amp-corpora-read-before-you-quote">1. Method &amp; corpora (read before you quote)</a></li>
+<li><a href="#2-the-subreddit-map-where-health-insurance-actually-gets-discussed">2. The subreddit map — where health insurance actually gets discussed</a></li>
+<li><a href="#3-the-2024-2026-trend-what-got-more-acute">3. The 2024 → 2026 trend: what got more acute</a></li>
+<li><a href="#4-the-eight-pain-points">4. The eight pain points</a></li>
+<li><a href="#5-deductibles-amp-super-top-up-deep-dive">5. Deductibles &amp; super top-up — deep dive</a></li>
+<li><a href="#6-market-facts-cited">6. Market facts (cited)</a></li>
+<li><a href="#7-the-distribution-challenge-synthesis">7. The distribution challenge — synthesis</a></li>
+<li><a href="#8-what-the-community-says-actually-works-the-positive-playbook">8. What the community says actually works (the positive playbook)</a></li>
+<li><a href="#9-thesis-angles-where-a-builder-could-move-the-needle">9. Thesis angles (where a builder could move the needle)</a></li>
+<li><a href="#10-source-index">10. Source index</a></li></ol></details></nav>
+<h1>Health Insurance in India — Research Docket</h1>
+<p><strong>What Indians on Reddit are actually saying, and what the market data says</strong>
+Compiled Dec 4, 2026 · 2,906 Reddit posts (2024 + 2026 full years) + 1,382 comments mined · Market stats cited to source</p>
+<hr />
+<h2 id="0-tl-dr-the-12-things-that-matter">0. TL;DR — the 12 things that matter</h2>
+<ol>
+<li><strong>Coverage is shallow.</strong> ~40% of India has any health coverage (58.2 crore lives, IRDAI FY25), and of those, <strong>47% are covered only through their employer</strong> (27.5 crore lives) vs just <strong>10% through individual retail policies</strong> (6 crore). The NITI Aayog "missing middle" — ~40 crore people — remains effectively untouched.</li>
+<li><strong>Employer coverage is a cliff, not a bridge.</strong> Group cover dies on your last working day; you can migrate only to the <em>same insurer's</em> retail plan (no cross-insurer porting), and almost nobody does. In a 2026 layoff-heavy market (r/IndiaFinance is full of these threads), the cliff is becoming a social event.</li>
+<li><strong>The trust deficit is the core disease.</strong> Claims paid <strong>~87% by number but ~71% by value</strong>; ~88% of ombudsman complaints are claim-related; 58% of entertainable complaints trace to mis-selling. On Reddit, "insurance is a scam" is a mainstream, upvoted position — and getting more so.</li>
+<li><strong>Fine print is the fastest-growing pain.</strong> 2024→2026, fine-print posts rose <strong>+4.4pp</strong> of all health-insurance conversation — the single most acute shift. The emblematic trap: <strong>room-rent linkage</strong>, where a ₹5,000/day room cap from 2019 silently turns a ₹2L bill into ₹1L out-of-pocket.</li>
+<li><strong>Cashless &amp; network access</strong> (+3.9pp) and <strong>waiting periods / pre-existing disease</strong> (+3.7pp) are the next two accelerating pains.</li>
+<li><strong>Premiums keep shocking people.</strong> 2024 filings: 15–35% hikes across 14 insurers; seniors up to 100% in a year. Jan 2026: health premiums +27% YoY. Medical inflation runs 11.5% (2026) — ~2.5–3x CPI.</li>
+<li><strong>People don't understand what they bought.</strong> r/personalfinanceindia's advice volume (33→39% of insurance posts) keeps rising <em>alongside</em> complaint volume — people are buying more, and discovering later what the fine print meant.</li>
+<li><strong>Super top-up is the best-kept secret and the worst-explained product.</strong> ~60–75% cheaper than equivalent base cover, but the deductible-year mechanics (explained below) reject claims people think are valid. Reddit's own experts rank the purchase-date/deductible-year mismatch as the #1 gotcha.</li>
+<li><strong>Mis-selling is systemic, not anecdotal.</strong> Individual agents source <strong>72% of retail health premium</strong>, and retail commissions roughly tripled FY23→FY25. The incentive structure and the trust deficit are the same problem viewed from two sides.</li>
+<li><strong>Government schemes entitle ~80 crore but are barely used.</strong> Utilization ~2% in studied districts; 39% of users still paid out-of-pocket. The coverage number is real; the usable-coverage number is far smaller.</li>
+<li><strong>The community's answer to everything is the ombudsman</strong> — Bima Bharosa/CIONS complaint flows are the one mechanism people report actually working (several threads document a full reversal of a baseless denial).</li>
+<li><strong>The distribution problem is a trust + affordability + design problem, not an awareness problem.</strong> 60.9% of people are <em>aware</em> of health insurance; 19.9% own a policy. The gap is not "never heard of it" — it's "don't trust it, can't afford it, don't understand it."</li>
+</ol>
+<hr />
+<h2 id="1-method-amp-corpora-read-before-you-quote">1. Method &amp; corpora (read before you quote)</h2>
+<p><strong>Corpora</strong> — full-year Reddit posts from the three money subreddits, fetched from the arctic-shift archive, keyword-filtered for health insurance:</p>
+<table>
+<thead>
+<tr>
+<th>Corpus</th>
+<th>Raw posts</th>
+<th>Health-insurance posts</th>
+<th>Date range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>r/personalfinanceindia 2024</td>
+<td>21,842</td>
+<td><strong>1,057</strong></td>
+<td>2024-01-01 → 2024-12-30</td>
+</tr>
+<tr>
+<td>r/personalfinanceindia 2026</td>
+<td>15,718</td>
+<td><strong>919</strong></td>
+<td>2026-01-01 → 2026-12-04</td>
+</tr>
+<tr>
+<td>r/IndiaInvestments 2024</td>
+<td>13,791</td>
+<td><strong>544</strong></td>
+<td>2024-01-01 → 2024-12-30</td>
+</tr>
+<tr>
+<td>r/IndiaInvestments 2026</td>
+<td>9,607</td>
+<td><strong>140</strong></td>
+<td>2026-01-01 → 2026-12-04</td>
+</tr>
+<tr>
+<td>r/IndiaFinance 2026</td>
+<td>14,940</td>
+<td><strong>229</strong></td>
+<td>2026-01-01 → 2026-12-04</td>
+</tr>
+<tr>
+<td>r/IndiaFinance 2024</td>
+<td>965</td>
+<td>17</td>
+<td>2024-03-05 → 2024-12-28 (thin)</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>76,863</strong></td>
+<td><strong>2,906</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Comment mining</strong> — the 19 highest-signal threads per pain bucket: <strong>1,382 comments</strong> retrieved from the archive (full JSON saved in <code>comments/</code>).</p>
+<p><strong>Honesty notes</strong>
+- <strong>Sub bias:</strong> Reddit India = urban, English-speaking, salaried, tech-heavy. These are the people who <em>can</em> buy retail health insurance. Tier-2/3 and rural India (the actual distribution frontier) barely appears here. Treat every Reddit claim as "the urban educated buyer's voice."
+- r/IndiaInvestments posts carry short selftexts (mostly title-only link posts) — its bucket numbers lean on titles; read them as directional.
+- r/IndiaFinance's 2024 corpus is tiny (the sub only took off in 2025–26); the 2024 baseline is driven by PFI + II.
+- Comment archives cap at 100 comments/thread; some threads may have gaps. Every quote below is verbatim from what was retrieved, with a permalink.
+- Buckets are multi-label (a post can hit several), so percentages sum above 100.</p>
+<p><strong>Archive + window + n per corpus</strong> — stated per the trend methodology; the density shifts themselves are findings (see §3).</p>
+<hr />
+<h2 id="2-the-subreddit-map-where-health-insurance-actually-gets-discussed">2. The subreddit map — where health insurance actually gets discussed</h2>
+<table>
+<thead>
+<tr>
+<th>Subreddit</th>
+<th>What it's good for</th>
+<th>Signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>r/personalfinanceindia</strong></td>
+<td>The primary source. Buying advice, claim fights, renewal shocks, parents' coverage. Richest corpus (1,976 insurance posts over 2 years).</td>
+<td>The salaried, reasonably-paid buyer; the "I earn well but I'm scared" cohort</td>
+</tr>
+<tr>
+<td><strong>r/IndiaFinance</strong></td>
+<td>The new anxiety hub — grew ~15x (965→14,940 posts). Job-loss → no-insurance threads, group-cover reality checks, "fake rich techie" ICU stories.</td>
+<td>Younger, poorer-money crowd; the employer-coverage cliff is most visible here</td>
+</tr>
+<tr>
+<td><strong>r/IndiaInvestments</strong></td>
+<td>Older, more analytical crowd. Policy-structure threads (room-rent mechanics, super top-up design), insurer reliability rankings.</td>
+<td>Declining insurance chatter (544→140) but the highest-quality structural discussion</td>
+</tr>
+<tr>
+<td><strong>r/AskIndia</strong></td>
+<td>High volume, near-zero insurance yield. Skip.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>r/IndiaTax</strong></td>
+<td>80D deduction angle only — why <em>some</em> people buy at all. Thin.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>r/healthinsurance</strong></td>
+<td>US-centric. Not useful for India.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>No dedicated Indian health-insurance subreddit exists</strong> (probed <code>InsuranceIndia</code>, <code>india_insurance</code> — empty in archives).</td>
+<td>The market's advice vacuum is filled by PFI/IF/II + external tools (Policybazaar, Ditto, Beshak) that get <em>referenced inside</em> Reddit.</td>
+<td>A signal in itself: demand for advice has no dedicated home</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-the-2024-2026-trend-what-got-more-acute">3. The 2024 → 2026 trend: what got more acute</h2>
+<p>Pooled share of all health-insurance posts, by theme (multi-label; identical regexes both years):</p>
+<table>
+<thead>
+<tr>
+<th>Theme</th>
+<th style="text-align: right;">2024 (n=1,618)</th>
+<th style="text-align: right;">2026 (n=1,288)</th>
+<th style="text-align: right;">Δ pp</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fine print / exclusions / sub-limits</td>
+<td style="text-align: right;">4.3%</td>
+<td style="text-align: right;">8.8%</td>
+<td style="text-align: right;"><strong>+4.4</strong></td>
+<td>🔺 Intensifying — structural</td>
+</tr>
+<tr>
+<td>Cashless &amp; network access</td>
+<td style="text-align: right;">5.7%</td>
+<td style="text-align: right;">9.5%</td>
+<td style="text-align: right;"><strong>+3.9</strong></td>
+<td>🔺 Intensifying</td>
+</tr>
+<tr>
+<td>Waiting periods &amp; PED</td>
+<td style="text-align: right;">9.0%</td>
+<td style="text-align: right;">12.7%</td>
+<td style="text-align: right;"><strong>+3.7</strong></td>
+<td>🔺 Intensifying</td>
+</tr>
+<tr>
+<td>Claims process hassle (TPA, docs, delays)</td>
+<td style="text-align: right;">2.3%</td>
+<td style="text-align: right;">5.3%</td>
+<td style="text-align: right;"><strong>+2.9</strong></td>
+<td>🔺 Rising</td>
+</tr>
+<tr>
+<td>"Scam" sentiment</td>
+<td style="text-align: right;">2.7%</td>
+<td style="text-align: right;">5.1%</td>
+<td style="text-align: right;"><strong>+2.4</strong></td>
+<td>🔺 Rising</td>
+</tr>
+<tr>
+<td>Buying advice</td>
+<td style="text-align: right;">31.3%</td>
+<td style="text-align: right;">33.7%</td>
+<td style="text-align: right;">+2.4</td>
+<td>↗ Demand growing</td>
+</tr>
+<tr>
+<td>Claim denial</td>
+<td style="text-align: right;">1.5%</td>
+<td style="text-align: right;">3.8%</td>
+<td style="text-align: right;">+2.3</td>
+<td>🔺 Rising</td>
+</tr>
+<tr>
+<td>Corporate→personal cliff (porting, layoffs)</td>
+<td style="text-align: right;">4.2%</td>
+<td style="text-align: right;">6.4%</td>
+<td style="text-align: right;">+2.2</td>
+<td>🔺 Rising</td>
+</tr>
+<tr>
+<td>Premium hikes</td>
+<td style="text-align: right;">2.3%</td>
+<td style="text-align: right;">2.6%</td>
+<td style="text-align: right;">+0.4</td>
+<td>→ High, steady</td>
+</tr>
+<tr>
+<td>Super top-up / deductibles</td>
+<td style="text-align: right;">6.1%</td>
+<td style="text-align: right;">6.2%</td>
+<td style="text-align: right;">+0.1</td>
+<td>→ Niche, stable</td>
+</tr>
+<tr>
+<td>Parents / seniors</td>
+<td style="text-align: right;">31.6%</td>
+<td style="text-align: right;">31.2%</td>
+<td style="text-align: right;">−0.4</td>
+<td>→ The largest single theme, constant</td>
+</tr>
+<tr>
+<td>Tax (80D)</td>
+<td style="text-align: right;">2.5%</td>
+<td style="text-align: right;">1.9%</td>
+<td style="text-align: right;">−0.5</td>
+<td>↘ Fading as a purchase driver</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The meta-story:</strong> two years ago the conversation was "which policy should I buy" + "how do I cover my parents." Today it's the same buying volume <strong>plus</strong> a fast-growing post-purchase grievance layer — what the fine print <em>actually</em> means, why cashless failed, why the claim is stuck, why the renewal doubled. People are buying more and discovering the mismatch later. The product is being sold on trust; the experience is delivering fine print.</p>
+<p><strong>Sub-level reads (r/personalfinanceindia, the richest sub):</strong> claim_denial 1→4%, fine_print 6→10%, waiting_ped 9→14%, cashless 7→9%, porting_corporate 5→8%, claims_hassle 3→6%, scam 3→6%, buying_advice 33→39%. Every complaint category is up inside the flagship sub too — this is not a composition effect.</p>
+<p><strong>Two structural signals from raw volume:</strong>
+- r/personalfinanceindia shrank 28% in total posts (21.8K→15.7K) <em>while</em> insurance's share of its conversation rose 4.8%→5.8% — insurance anxiety is one of the few topics holding share in a shrinking sub.
+- r/IndiaFinance exploded ~15x; its insurance posts grew 13x (17→229). The younger, poorer-money crowd — the exact cohort employer coverage abandons first — is now the fastest-growing health-insurance conversation on Indian Reddit.</p>
+<hr />
+<h2 id="4-the-eight-pain-points">4. The eight pain points</h2>
+<h3>4.1 Fine print &amp; the room-rent trap — THE most acute pain (+4.4pp)</h3>
+<p><strong>The mechanism:</strong> Indian hospital pricing scales with the room you pick — surgeon fees, nursing, diagnostics all multiply by room tier. Policies cap "room rent" (commonly ₹5,000–6,000/day, often written years ago and never indexed) and then apply <strong>proportional deduction</strong> to the <em>entire bill</em>. A deluxe room with a stale ₹5K cap can halve an otherwise-covered ₹2L bill.</p>
+<p><strong>The community's own words (r/personalfinanceindia, May 2026, s=319, c=78 — "Why is everything in hospitals linked to the room you pick?"):</strong></p>
+<blockquote>
+<p>"The professionally important thing every Indian health insurance buyer needs to do before their next renewal is find a policy that offers either no room rent capping or a fixed room rent limit that actually matches the current market rate in their city, because a Rs 5,000 per day room rent limit written into a policy in 2019 that has never been updated for medical inflation is not health insurance coverage, it is a document that gives you the feeling of being insured while engineering a situation where a Rs 2 lakh hospital bill results in Rs 1 lakh out of pocket expense that nobody mentioned when you were signing the premium cheque every year." (+59)</p>
+<p>"He is saying normal insurance not covering 9.5k room rent is standard. Most have a 6k limit. Proportional deduction on entire bill is standard too. So is copay + non medical clause." (+7, on the ₹5L "free" group policy thread, r/IndiaFinance Nov 2026)</p>
+<p>"The catch with buying a health insurance policy with no room rent limit" (r/IndiaInvestments, Oct 2024, s=92, c=41 — a whole thread dissecting how "no room rent limit" plans claw back value via other sub-limits)</p>
+</blockquote>
+<p><strong>Why this hurts:</strong> it converts the buyer's one clear mental model — "I'm covered up to ₹5L" — into a fraction they can't compute in advance. The mismatch between <em>sold</em> ("₹5L cover") and <em>delivered</em> ("₹1L paid, ₹1L you pay") is the single most upvoted structural grievance in the corpus.</p>
+<h3>4.2 Claim denial &amp; partial payment (denial posts 1.5→3.8% of corpus; but present inside most other buckets too)</h3>
+<p><strong>What the data says:</strong> claims paid ~87% by number but <strong>~71% by value</strong> (FY24); ~8–11% repudiated by number, ₹10,937 crore repudiated in FY24 alone; ~88% of ombudsman complaints are claim-related.</p>
+<p><strong>The community's own words:</strong></p>
+<blockquote>
+<p>"The real issue is the insurance company just did what they had to do anyways. <strong>No penalty for the wrong denial.</strong>" (+58 — r/personalfinanceindia, May 2026, "Insurance company rejected my friend's claim. We got it paid in 6 weeks. Here's exactly what worked")</p>
+<p>"Care and star are notorious for rejecting genuine claims so don't worry. Fight and get claim back" (+36 — r/IndiaInvestments, Sep 2024)</p>
+<p>"And this company claims 99% successful claims settlement ratio. Even partial claims &amp; denied claims are included in this 99% .. Lol All gimmicks &amp; scams!" (+57 — r/personalfinanceindia, Apr 2024, on the HDFC ERGO "tension" rejection)</p>
+<p>"Your hospital did you dirty, not the insurance. Even well known hospitals like Apollo will charge more for surgeries than what is allowed per the policy… they sneaked in anesthesiologists and assisting surgeons who are heads of their respective departments… In the end I paid the amount out of pocket." (+106 — r/IndiaInvestments, Aug 2024)</p>
+</blockquote>
+<p><strong>The deeper pattern:</strong> the community has split the blame three ways — insurer (denial-first posture), hospital (room-tier pricing, phantom senior surgeons), and policy structure (sub-limits). But the <em>buyer</em> always pays. And note the asymmetry the top quote names: <strong>there is no penalty for a wrong denial</strong>, so denial-first is economically rational for insurers.</p>
+<p><strong>What actually works (community consensus):</strong> grievance officer → Bima Bharosa/CIONS → ombudsman. The Sep 2024 r/IndiaInvestments thread documents a full reversal:</p>
+<blockquote>
+<p>"my mother's claim was rejected on baseless claims and yes writing to bhima bharosa indeed worked… 1. Write to grievance officer of the company… 2. If required escalate… 3. If they still deny, email the grievance officer with all records." (+36)</p>
+</blockquote>
+<h3>4.3 Waiting periods &amp; pre-existing disease — the non-disclosure trap (+3.7pp, now 12.7% of corpus)</h3>
+<p><strong>The mechanism:</strong> 2–4 year waiting periods for named diseases (cataract, hernia, joint replacement, piles…) and 36-month PED waiting (capped by IRDAI's 2024 regs — it used to be 48). The trap is two-sided: insurers reject claims citing "undisclosed" conditions found in any old test result; buyers genuinely don't know a 2019 blood-test note counts as "pre-existing." Both sides are real, and both appear constantly.</p>
+<p><strong>The community's own words:</strong></p>
+<blockquote>
+<p>"My mother has stage 3 cancer and our health insurance has been completely useless…" (r/personalfinanceindia, Mar 2026, s=145, c=54 — ₹50K/yr premium, reimbursements trickling)</p>
+<p>"I was in the same situation a year ago when my mother too got detected with cancer and we had to get all of her chemos reimbursed… What helped me the most was to file all the prescriptions and bills, arrange them by date… I would track each of my expense in excel." (+55 — same thread; the "survival guide" genre)</p>
+<p>"Never buy Care Health!" (r/personalfinanceindia, Sep 2024, s=138, c=61)</p>
+</blockquote>
+<p><strong>Regulatory relief arrived but hasn't landed:</strong> IRDAI's 2024 regs cut PED waiting to 36 months, disease waiting to 36, moratorium to 60 months, and removed the age cap. But these apply at filing; the community's <em>experience</em> in 2026 still reads like 2024 — the corpus shows waiting-period complaints <em>rising</em>, not falling.</p>
+<h3>4.4 Cashless &amp; network access (+3.9pp, 9.5% of corpus)</h3>
+<p><strong>The mechanism:</strong> cashless works only at network hospitals with the insurer's negotiated rates; outside that, you pay first and beg for reimbursement. IRDAI's "Cashless Everywhere" (Jan 2024) opened ~40,000 registered hospitals — but acceptance depends on hospital consent, and the community's lived experience is that "in network" doesn't mean "everything is covered" (see room-rent linkage).</p>
+<p><strong>The community's own words:</strong></p>
+<blockquote>
+<p>"You shouldve opted for cashless. Easy to say from far." (+18 — on the cancer thread, where cashless wasn't usable in practice)</p>
+<p>"Another approach you can take is to check with the doctor if they're attached to another hospital which is part of your insurer's network." (+10)</p>
+<p>"When I spoke with the head of insurance at 1 of the hospitals, they told me about this negotiated rate that the hospital has with each insurer based on the services they provide, volume of business, marketing spent, etc." (+4 — r/IndiaFinance, Nov 2026)</p>
+</blockquote>
+<p><strong>The deeper issue:</strong> network economics are opaque to the buyer — negotiated rates differ by hospital × insurer, and the patient discovers their number at the billing desk. Access isn't binary (covered/not) but a matrix nobody can see.</p>
+<h3>4.5 Premium hikes &amp; renewal shocks (steady 2.3–2.6% share — but the <em>dollar</em> anger is rising with premiums)</h3>
+<p><strong>What the data says:</strong> 2024 renewal filings 15–35% across 14 insurers; seniors up to 100%/yr; Jan 2026 premiums +27% YoY; standalone health insurers' underwriting losses doubled to ₹1,635 crore (FY25); ~18% of individual policyholders considered dropping/downgrading cover (IBAI 2024). IRDAI capped senior-citizen hikes at 10%/yr (Jan 2025) — but only for policies filed after Jan 31, 2025; legacy policies escape the cap.</p>
+<p><strong>The community's own words:</strong></p>
+<blockquote>
+<p>"Rant - Aditya Birla 15 lakhs health policy has premium hiked by 100% without any claim for 44yr" (r/personalfinanceindia, Nov 2024, s=77, c=47)</p>
+<p>"HDFC Ergo Health Insurance premium increased by 35% in 1 year due to company initiated policy update" (r/IndiaInvestments, Dec 2024, s=61, c=54)</p>
+<p>"40% increase in health insurance premium - Is this a norm?" (r/IndiaInvestments, Apr 2024, s=61, c=54)</p>
+<p>"Insurance companies keep cancelling existing plans for more expensive new plans… My premium went up 100% gradually over a 10 year period in which no claims were made. Post covid, all insurers have hiked their premiums." (+41 — r/IndiaInvestments, Dec 2024)</p>
+<p>"Health Insurance premium are sky rocketing with claim rejection… For aged parents, health insurance looks unaffordable." (+27 — same thread)</p>
+</blockquote>
+<p><strong>The behavioral risk this creates:</strong> the self-insure crowd. </p>
+<blockquote>
+<p>"Instead of availing a health insurance, I have setup a mutual fund dedicated to my health expenses… Right now I have my office provided health insurance so I don't need to touch my health mutual fund." (+13 — r/personalfinanceindia, Nov 2024)</p>
+</blockquote>
+<p>This is the dangerous rationalization: employer cover + DIY fund = no retail policy, which is exactly how the 47%-employer-covered cohort stays naked after job loss.</p>
+<h3>4.6 The corporate→individual cliff (+2.2pp, 6.4% of corpus — and the sharpest <em>story</em> of 2026)</h3>
+<p><strong>The mechanism:</strong> 27.5 crore lives ride on employer group cover (47% of all insured lives). On exit: cover ends the last working day. IRDAI allows migration to the same insurer's retail plan with credit carry-over — but <strong>no cross-insurer porting</strong>, and the conversion is manual, discovered late, and rarely done.</p>
+<p><strong>The community's own words (the defining 2026 thread — r/IndiaFinance, Nov 2026, s=578, c=170: "Found out my company's 'free' ₹5 Lakh group health insurance barely covers anything after my mom…"):</strong></p>
+<blockquote>
+<p>"Being dependent on company policy is dumb! There is always a risk like for eg a layoff" (+7)</p>
+<p>"It not like the insurance promised something else and delivered something else." (+7 — the resigned acceptance that the ₹5L headline was always worth much less)</p>
+</blockquote>
+<p><strong>The layoff crossover:</strong> the same sub's "Got laid off yesterday, and my family might lose our home" genre (s=204, Nov 2026) now regularly features insurance as one of the things that vanished with the job.</p>
+<p><strong>And the ICU reality check (r/IndiaFinance, Aug 2026, s=392, c=89 — "I was living like a fake rich techie making ₹1.8L/month, until an ICU emergency exposed how broke…"):</strong></p>
+<blockquote>
+<p>"My dad's medical bill racked up to 17L. 5L of which was covered from the corporate insurance. But I did have to pay the rest myself." (+40)</p>
+<p>"Term Insurance and medical insurance are non-negotiable." (+40, same comment)</p>
+</blockquote>
+<p><strong>The structural read:</strong> employer cover has become the country's <em>default health plan</em> — subsidized by the employer, unexplained by anyone, gone at exit. It trains the exact complacency that produces the naked-at-layoff cohort.</p>
+<h3>4.7 Mis-selling &amp; agent distrust (the distribution pain)</h3>
+<p><strong>What the data says:</strong> individual agents source <strong>72.19% of retail health premium</strong>; retail health commissions roughly <strong>tripled FY23→FY25</strong> (10%→~30%); 58% of entertainable ombudsman complaints (2022–23) are mis-selling; 63% of customers believe agents prioritize commissions (Upstox 2026).</p>
+<p><strong>The community's own words:</strong></p>
+<blockquote>
+<p>"Never buy health insurance online. Never buy health insurance through agents. They will shove policies down your throat. Always buy health insurance through an advisor (unbiased, experienced and will help during claims settlement). The agents are like leeches till you pay the premium. When it comes to settlement, they vanish. Saying from experience." (+9 — r/personalfinanceindia, Nov 2024)</p>
+<p>"I bought the policy for parents and had a call with their customer service… they constantly criticized me for buying the policy through third party… I immediately cancelled the insurance." (+6 — "Never buy Care Health!" thread)</p>
+</blockquote>
+<p><strong>The trap:</strong> the commission structure makes the <em>agent</em> the product's biggest enemy of trust at exactly the moment distribution depends on agents. When commissions tripled, the trust deficit got funded.</p>
+<h3>4.8 Under-insurance &amp; the emergency-fund vacuum</h3>
+<p><strong>The community's own words:</strong></p>
+<blockquote>
+<p>"Indians are over-insured on life and under-insured on health" (r/IndiaFinance, May 2026, s=39 — a whole thesis in a title)</p>
+<p>"Health insurance in India is a waste of money. The health insurance companies don't like to pay out, and keep creating unusual problems. Better create savings with that money, which would actually work for you." (+5 — same thread; the counter-position, upvoted, in 2026)</p>
+<p>"Indians are under insured on life too. Endowment policies are NOT a substitute for life insurance, though they're sold as 'life insurance'." (+3)</p>
+</blockquote>
+<p><strong>The counterpoint that keeps the market alive (r/personalfinanceindia, Jul 2024, s=231, c=76 — "Insurance (Health and Term) saved me from going broke, buy one"):</strong></p>
+<blockquote>
+<p>"Stories like these are helpful. My dad went into cancer treatment with no coverage of his own. If it wasn't for my office coverage, it would have cost us 15 lakh easy. The first thing I did after [was get my own policy]." (+14)</p>
+</blockquote>
+<p>Positive experiences exist and get huge engagement — which is itself evidence the negative default is so strong that survival stories are newsworthy.</p>
+<hr />
+<h2 id="5-deductibles-amp-super-top-up-deep-dive">5. Deductibles &amp; super top-up — deep dive</h2>
+<h3>Mechanics</h3>
+<ul>
+<li><strong>Top-up:</strong> pays only when a <em>single</em> hospitalization bill exceeds the deductible (per-claim).</li>
+<li><strong>Super top-up:</strong> pays when the <em>aggregate</em> of bills in a policy year crosses the deductible. Two ₹2L bills with a ₹3L deductible: top-up pays ₹0, super top-up pays ₹1L.</li>
+<li>The standard design: set the deductible equal to your base policy (or employer group) sum insured, buy 3–10x that as super top-up, and you get large cover for <strong>~60–75% less premium</strong> than an equivalent base policy.</li>
+</ul>
+<h3>Market reality</h3>
+<ul>
+<li><strong>No official adoption data.</strong> IRDAI's annual report does not break out top-up/super top-up premium or policy counts. The product is significant in advice circles and invisible in official statistics.</li>
+<li>Cost ballparks (2026 sources): ₹10L base + ₹90L super top-up ≈ ₹13,800/yr vs ~₹34,500/yr for a ₹1 crore base (60% cheaper); super top-up alone (₹20–50L, ₹5L deductible) ≈ ₹2,500–8,000/adult/yr.</li>
+</ul>
+<h3>The gotchas the community knows (r/IndiaInvestments, Jul 2024 — "Is it a good idea to only rely on a Super top up without a base plan?", s=42, c=51)</h3>
+<p>The top comment is the single best explanation of the product's hidden design, verbatim:</p>
+<blockquote>
+<p>"Super top up, obviously, has this benefit of giving a really large cover at much smaller premium. However, there are some nuances… 1. Most of the super top-up policy don't cover organ transplant or other similar big budget hospitalisation. 2. They generally come with restrictions like room rent, consumables, etc. 3. You don't get cashless treatment unless you have the base policy from the same insurance provider. 4. Your employer's health insurance may not cover everything, or… your employer doesn't want to spend as much, or insurance provider incurred loss in that plan and they want to discontinue it. 5. <strong>Purchase date should be same or as close as possible to the renewal date of corporate health insurance policy for you to get your claims settled smoothly. Last one is the most important of all.</strong>" (+42)</p>
+</blockquote>
+<p>And the deductible-year trap, explained precisely by another commenter (+5):</p>
+<blockquote>
+<p>"Let's say that you have an accident in August and your base insurance paid 5 lakhs for it. If your parents meet an accident in October… you will turn to the super top-up policy… <strong>But super top-up will refuse to pay the claim, and rightfully so.</strong> Reason being that their year starts from 15th September… they will ask you to show the evidence that you have paid 5 lakhs after 15th September. Since you paid the 5 lakhs in August, that payment won't count and your claim will be rejected."</p>
+</blockquote>
+<h3>The strategic read</h3>
+<p>Super top-up on top of corporate base cover is the <em>economically correct</em> answer to India's coverage problem for the employed middle class — ₹1 crore effective cover for ~₹3–6K/yr — and it's barely used because:
+1. The deductible-year alignment (with corporate renewal dates) is a coordination puzzle nobody explains at purchase.
+2. No cashless without same-insurer base → reimbursement-only when you most need frictionless.
+3. Exclusions (organ transplant!) sit in the fine print of a product people buy <em>because</em> it's cheap.
+4. The product's natural seller (the insurer) would rather sell the 4x-priced base policy.</p>
+<p><strong>This product is the sharpest "sold vs expected" mismatch in the entire market</strong>: a rational, affordable answer to catastrophic coverage that structurally misaligns at the exact moment of catastrophe.</p>
+<hr />
+<h2 id="6-market-facts-cited">6. Market facts (cited)</h2>
+<h3>Penetration</h3>
+<ul>
+<li>NSSO 75th round (2017–18): <strong>14% rural / 19% urban</strong> had any health-expenditure coverage (~86% uncovered). Hospitalization financed ~80% out-of-pocket.</li>
+<li>NITI Aayog "Missing Middle" (2021): bottom ~50% (70 crore) under PM-JAY/state schemes, ~20% (25 crore) via ESIC/CGHS + voluntary private, <strong>~30% (40 crore) uncovered "missing middle"</strong> — and NITI itself warns real uncovered share is likely higher.</li>
+<li>IRDAI FY25 (report released Dec 2025): <strong>58.20 crore lives covered (~40% of population)</strong> under 2.65 crore policies; health premium <strong>₹1,17,505 crore (+9.12%)</strong>. Insurance penetration 3.7% of GDP (world ~7.3%), density US$97.</li>
+</ul>
+<h3>Employer-only coverage — the number you asked for</h3>
+<ul>
+<li><strong>Group/employer: 27.51 crore lives — 47.4% of all insured lives</strong> (₹61,435 crore premium, FY25).</li>
+<li>Individual retail: <strong>6.01 crore lives — 10.3%</strong> (₹46,611 crore).</li>
+<li>Government schemes: 24.54 crore lives — 42.3% (₹9,459 crore).</li>
+<li>ESIC: 14.44 crore beneficiaries (Mar 2024); CGHS: ~47.6 lakh (2023–24, +39% in 4 years).</li>
+<li>On job exit: group cover ends last working day; migration only to same insurer's retail plan with credit carry-over; cross-insurer porting from group is not allowed. <strong>No aggregate porting/conversion statistic is published</strong> — the 6-crore-vs-27.5-crore gap is the structural evidence.</li>
+</ul>
+<h3>Government schemes</h3>
+<ul>
+<li>PM-JAY: ₹5L/family/yr; ~12 crore families (~55 crore people) post-2022 revision; Oct 2024 expansion to all 70+ citizens (+4.5 crore families).</li>
+<li>Entitled: ~15.14 crore PM-JAY + 8.57 crore state-scheme families ≈ <strong>80+ crore people</strong> (Mar 2025).</li>
+<li>Utilization: cumulative admissions authorized <strong>12.69 crore / ₹1.92 lakh crore (June 2026)</strong> — but district studies show <strong>~2% utilization</strong> (Puducherry), 39% of users still paying out-of-pocket (Kanpur), and low operational awareness of eligibility/hospitals.</li>
+</ul>
+<h3>OOPE &amp; medical inflation</h3>
+<ul>
+<li>OOPE = <strong>39.4% of total health expenditure (2021–22)</strong>, down from 64.2% (2013–14); a later NHA-linked report cites 42.7% (2023–24). Still among the highest OOPE burdens of any major economy.</li>
+<li>Medical inflation (Aon trend rates): <strong>13.0% (2023) → 12.0% (2024) → 11.5% (2026) → 10.1% (2027 projected)</strong> — consistently ~2.5–3x CPI, above APAC average.</li>
+</ul>
+<h3>Claims &amp; trust</h3>
+<ul>
+<li>Settlement: <strong>87.5% of claims by number (FY25)</strong> but <strong>71.3% by value (FY24)</strong>; ₹10,937 crore repudiated (FY24); ~8% repudiation rate by number (FY25).</li>
+<li>ICR: whole-market 86.98% (FY25); standalone health insurers 68.06%; PSU general insurers &gt;100%.</li>
+<li>Ombudsman: <strong>31,490 health complaints FY24 (+21.7% YoY)</strong> — the largest category; Bima Bharosa 2,57,790 grievances FY25; ~88% of complaints claim-related.</li>
+</ul>
+<h3>Distribution</h3>
+<ul>
+<li>54.4 lakh individual agents (FY25); severe churn (11.15 lakh appointed vs 8.87 lakh terminated in one year).</li>
+<li>Individual agents source <strong>72.19% of retail health premium</strong>; brokers 31.98% of all health premium and 52.99% of group.</li>
+<li>Retail health commissions: <strong>~10% → ~30% (FY23→FY25)</strong>.</li>
+<li><strong>GST: 18% on health premiums → exempted for individual policies from 22 Sep 2025 (56th GST Council); group/corporate health remains at 18%.</strong></li>
+<li>Awareness vs ownership: 60.9% aware of health insurance, 19.9% own a policy (Pune hospital survey); financial literacy 27% (RBI).</li>
+</ul>
+<h3>Regulatory timeline 2024–2026</h3>
+<table>
+<thead>
+<tr>
+<th>When</th>
+<th>What</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>23 Jan 2024</td>
+<td>IRDAI "Cashless Everywhere"</td>
+<td>~40,000 hospitals eligible; hospital consent still required in practice</td>
+</tr>
+<tr>
+<td>1 Apr 2024</td>
+<td>Insurance Products Regulations 2024</td>
+<td>PED waiting cap 36mo (was 48); disease waiting 36mo; moratorium 60mo (was 96); <strong>no max entry age</strong>; lifelong renewability</td>
+</tr>
+<tr>
+<td>30 Jan 2025</td>
+<td>Senior-citizen premium hike cap</td>
+<td>Max 10%/yr for 60+ — <strong>applies only to policies filed after 31 Jan 2025</strong>; legacy policies escape</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>Internal ombudsman mandate</td>
+<td>Cases up to ₹50 lakh unresolved 30+ days must be answered</td>
+</tr>
+<tr>
+<td>22 Sep 2025</td>
+<td>GST exemption (individual health)</td>
+<td>18% → 0% for individual/family-floater/senior policies; group stays 18%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="7-the-distribution-challenge-synthesis">7. The distribution challenge — synthesis</h2>
+<p><strong>The question:</strong> why can't India distribute health insurance to the other 60–70%?</p>
+<p>It is four stacked problems, and each makes the next worse:</p>
+<ol>
+<li><strong>Trust (the binding constraint).</strong> The urban buyer who <em>can</em> afford it increasingly says "scam." The data half-agrees: 71% of claim value paid, ~11% of claims repudiated, wrong denials with no penalty, 58% mis-selling share of complaints. Every mis-sold policy manufactures another anti-seller. Trust doesn't scale by mandate; it scales by experience — and experience is the weakest link.</li>
+<li><strong>Affordability vs medical inflation.</strong> Premiums compound at 10–15%+/yr against 4–6% CPI and ~6–8% income growth for most of the middle. The affordable endgame (super top-up + base) is too complex to self-assemble (see §5). The missing middle (~40 crore) isn't a premium-discount problem; it's a product-design + distribution problem.</li>
+<li><strong>The employer crutch.</strong> 47% of covered lives ride free group cover — which depresses individual demand, ends at job loss, and isn't portable. The market's biggest distribution asset (employers) currently works <em>against</em> durable coverage.</li>
+<li><strong>The agent paradox.</strong> 72% of retail premium flows through a channel whose incentive to over-sell just tripled, in a market where the #1 complaint is being over-sold. Digital channels exist (Policybazaar, Ditto, Acko) but the corpus shows buyers still arrive at purchase armed with nothing — then discover room-rent linkage, deductible years, and PED clauses at claim time.</li>
+</ol>
+<p><strong>Put differently:</strong> the product is sold as a promise ("₹5L cover, cashless, from day one") and delivered as a legal contract the buyer first reads during the claim. Distribution in India's case is not a reach problem — agents reach everywhere — it's a <em>design-and-trust</em> problem that makes every extra million policies purchased produce a million new complaint stories.</p>
+<hr />
+<h2 id="8-what-the-community-says-actually-works-the-positive-playbook">8. What the community says actually works (the positive playbook)</h2>
+<ol>
+<li><strong>The ombudsman path works.</strong> Grievance officer → Bima Bharosa/CIONS → ombudsman; documented reversals of baseless denials. The state's one functioning consumer lever is the community's most-recommended tool.</li>
+<li><strong>"Read the entire policy document… ask them which particular section states your treatment is capped… make them point out under which section they are denying."</strong> (+37) — the ask-for-the-clause playbook.</li>
+<li><strong>Policy hygiene at purchase:</strong> no/low room-rent cap matched to your city's real rates, cashless-first networks, waiting-period read-through, and super top-up bought <em>aligned to the corporate renewal date</em>.</li>
+<li><strong>Independent advisors over agents</strong> ("agents are leeches till you pay the premium… advisors will help during claims").</li>
+<li><strong>Emergency funds + insurance, never instead of</strong> — the ICU threads converge on "insurance is non-negotiable; also keep 3–6 months liquid."</li>
+</ol>
+<hr />
+<h2 id="9-thesis-angles-where-a-builder-could-move-the-needle">9. Thesis angles (where a builder could move the needle)</h2>
+<p>Each is grounded in a gap the corpus + stats expose:</p>
+<ol>
+<li><strong>The claims-advocacy layer.</strong> The community's most-recommended workflow is a manual complaint ladder. "No penalty for the wrong denial" is a product-shaped problem: automate the grievance ladder, track insurer denial baselines, and you monetize the trust deficit's resolution.</li>
+<li><strong>Job-exit coverage continuity.</strong> The employer cliff (27.5 crore lives, zero porting path, layoff-heavy 2026) is a distribution moment with a captive, motivated buyer. The conversion moment exists; the product doesn't.</li>
+<li><strong>Super top-up, made legible.</strong> The economically correct product for the employed middle class is trapped by deductible-year alignment, no-cashless, and exclusion fine print. Rebuild it as a consumer product (align-to-payroll, cashless where possible) and you sell ₹1 crore of cover for ₹3–6K.</li>
+<li><strong>Fine-print intelligence / policy audit.</strong> The +59 room-rent comment is a manual audit the entire market needs. A policy-audit layer (what will your policy <em>actually</em> pay for this hospital, this room, this disease) turns the #1 grievance into a product.</li>
+<li><strong>Trust-ranked distribution.</strong> 72% of retail premium flows through the least-trusted channel. A distribution layer built on claim-payment transparency (paid-by-value ratios per insurer per city, not marketing CSRs) attacks the scam-sentiment directly.</li>
+<li><strong>The missing middle.</strong> ~40 crore people, zero coverage, PM-JAY-ineligible by income, employer-ineligible by job type. Small-ticket catastrophic products (surgical packages, hospital cash, super top-up on state schemes) are the only economics that fit — and they need a distribution model that isn't commission agents.</li>
+</ol>
+<hr />
+<h2 id="10-source-index">10. Source index</h2>
+<p><strong>Primary threads (permalinks)</strong> — full comment archives in <code>comments/</code>:</p>
+<ul>
+<li>Found out my company's "free" ₹5 Lakh group health insurance barely covers anything — r/IndiaFinance, Nov 2026 — https://www.reddit.com/r/IndiaFinance/comments/1xw94x5/</li>
+<li>Why is everything in hospitals linked to the room you pick? — r/personalfinanceindia, May 2026 — https://www.reddit.com/r/personalfinanceindia/comments/1tieny7/</li>
+<li>My mother has stage 3 cancer and our health insurance has been completely useless — r/personalfinanceindia, Mar 2026 — https://www.reddit.com/r/personalfinanceindia/comments/1rlr8fv/</li>
+<li>Fake rich techie ₹1.8L/month until an ICU emergency — r/IndiaFinance, Aug 2026 — https://www.reddit.com/r/IndiaFinance/comments/1vwuohi/</li>
+<li>Rejected claim got paid in 6 weeks, here's what worked — r/personalfinanceindia, May 2026 — https://www.reddit.com/r/personalfinanceindia/comments/1tb8oal/</li>
+<li>Indians are over-insured on life and under-insured on health — r/IndiaFinance, May 2026 — https://www.reddit.com/r/IndiaFinance/comments/1t6xbe7/</li>
+<li>Refusing to pay the full amount for surgery — r/IndiaInvestments, Aug 2024 — https://www.reddit.com/r/IndiaInvestments/comments/1en2ifr/</li>
+<li>Aditya Birla premium hiked 100% without any claim — r/personalfinanceindia, Nov 2024 — https://www.reddit.com/r/personalfinanceindia/comments/1gtypga/</li>
+<li>HDFC Ergo premium +35% in 1 year — r/IndiaInvestments, Dec 2024 — https://www.reddit.com/r/IndiaInvestments/comments/1hbq69g/</li>
+<li>40% increase in premium — is this a norm? — r/IndiaInvestments, Apr 2024 — https://www.reddit.com/r/IndiaInvestments/comments/1cdiso1/</li>
+<li>The catch with no room rent limit policies — r/IndiaInvestments, Oct 2024 — https://www.reddit.com/r/IndiaInvestments/comments/1ga9ssv/</li>
+<li>Relying on super top-up without a base plan — r/IndiaInvestments, Jul 2024 — https://www.reddit.com/r/IndiaInvestments/comments/1e6b7us/</li>
+<li>Never buy Care Health! — r/personalfinanceindia, Sep 2024 — https://www.reddit.com/r/personalfinanceindia/comments/1fo6d7x/</li>
+<li>Claim denied on baseless grounds (Care) — r/IndiaInvestments, Sep 2024 — https://www.reddit.com/r/IndiaInvestments/comments/1fs6jrl/</li>
+<li>HDFC ERGO rejected claim due to "tension" — r/personalfinanceindia, Apr 2024 — https://www.reddit.com/r/personalfinanceindia/comments/1cahbwb/</li>
+<li>Most reliable health insurance companies — r/IndiaInvestments, Feb 2024 — https://www.reddit.com/r/IndiaInvestments/comments/1aqfox6/</li>
+<li>Cost of newborn delivery in Bangalore — r/personalfinanceindia, Oct 2024 — https://www.reddit.com/r/personalfinanceindia/comments/1g2zrc7/</li>
+<li>Insurance saved me from going broke — r/personalfinanceindia, Jul 2024 — https://www.reddit.com/r/personalfinanceindia/comments/1efs6vo/</li>
+<li>Got laid off yesterday — r/IndiaFinance, Nov 2026 — https://www.reddit.com/r/IndiaFinance/comments/1y5y350/</li>
+</ul>
+<p><strong>Market-stat sources (primary):</strong>
+- IRDAI Annual Report 2024–25: https://www.bestworstinsurance.com/in/documents/irdai-annual-report-2024-25 · https://lifeinscouncil.org/component/IRDAI%20Annual%20Report%202024-25.pdf
+- NITI Aayog, Health Insurance for India's Missing Middle (2021): https://www.niti.gov.in/sites/default/files/2023-02/Health-Insurance-for-India%E2%80%99s-Missing-Middle_08-12-2021.pdf
+- NSSO 75th round: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1593246
+- NHA OOPE: https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2058791
+- Aon medical trend rates: https://health.economictimes.indiatimes.com/news/industry/indias-medical-cost-growth-to-slow-to-10-1-in-2027-aon-report/135535439
+- Claim settlement ratios: https://productgrowth.in/numbers/health-insurance-claim-settlement-ratio-india
+- Ombudsman complaints: https://lawchakra.in/blog/health-insurance-complaints-2023-24
+- Agent base &amp; commissions: https://bfsi.economictimes.indiatimes.com/articles/insurance-agent-base-in-india-grows-to-544-lakh-in-fy25-irdai-report/131630711
+- GST exemption: https://www.lookuptax.com/tax-changes/india/gst-56th-council-insurance-exemption-2025
+- Senior-citizen premium cap: https://taxguru.in/corporate-law/irdai-limits-health-insurance-premium-rate-hike-senior-citizens.html
+- Jan 2026 premium growth: https://www.insurancebusinessmag.com/asia/news/life-insurance/india-health-insurance-premiums-climb-at-start-of-2026-566272.aspx
+- Products Regulations 2024: https://taxguru.in/corporate-law/insurance-regulatory-development-authority-india-insurance-products-regulations-2024.html
+- Mis-selling (58%): https://www.indiatoday.in/amp/business/personal-finance/story/insurance-trap-india-mis-selling-policies-irdai-agent-rbm-commissions-bank-targets-financial-illiteracy-2790046-2025-09-20</p>
+<p><strong>Companion data files</strong> (same folder): <code>corpora/</code> (all 6 filtered + raw post corpora as JSON), <code>comments/</code> (19 thread comment archives), <code>taxonomy_healthins.json</code> (bucket regexes), <code>top_threads.json</code> (48 ranked threads).</p>
+</div>
+</body>
+</html>

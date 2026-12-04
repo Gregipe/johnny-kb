@@ -30,8 +30,8 @@ Adoption beats invention. India's AI win condition is deploying off-the-shelf mo
 ## Connections
 
 - Hunar thesis confirmation: the report's adopters layer (banks, consumer discretionary, healthcare) is exactly Hunar's target set; the anon bank's AI collections trial (language-native, channel/time/tone optimisation) is a Hunar-shaped product already running.
-- SMB: MSME credit gap + 23% adoption = the capability gap the SMB research documented; "price-sensitive market needs crystal-clear business case" validates Hunar's ₹2/min economics framing.
+- SMB: MSME credit gap + 23% adoption = the capability gap the SMB research documented (`sources/smb-needs-comparative`, `sources/smb-ai-capability-gap`); "price-sensitive market needs crystal-clear business case" validates Hunar's ₹2/min economics framing.
 - Voice/vernacular: 22 official languages + regional-language tutors + vernacular collections = the sub-500ms Indian-language voice rail is the adoption infrastructure.
-- Intelligence inversion: "every dollar labs spend driving down cost of intelligence transfers consumer surplus to India" = commoditisation benefits the applicators, not the inventors.
+- Intelligence inversion (`concepts/intelligence-inversion`): "every dollar labs spend driving down cost of intelligence transfers consumer surplus to India" = commoditisation benefits the applicators, not the inventors.
 - Portfolio: the anti-AI diversifier argument (near-zero correlation, P/E 19 vs 40) is a live justification for NIFTYBEES/Nifty IT exposure in Greg's book.
 - Sovereign autonomy: US can ban a model without warning; India's local lightweight models + data-residency push = the trust/governance moat.

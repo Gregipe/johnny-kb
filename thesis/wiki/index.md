@@ -1,6 +1,6 @@
 # Index — Greg's Knowledge Wiki
 
-Last touched: 2026-11-22 (LLM synthetic consumers SSR paper)
+Last touched: 2026-12-04 (health insurance docket ingest)
 
 ## Sources
 - [llm-wiki-karpathy](sources/llm-wiki-karpathy.md) — LLM Wiki pattern — 2026-11-06
@@ -17,6 +17,7 @@ Last touched: 2026-11-22 (LLM synthetic consumers SSR paper)
 - [llm-synthetic-consumers-ssr](sources/llm-synthetic-consumers-ssr.md) — SSR synthetic consumer panels (PyMC × Colgate) — 2026-11-22
 - [db-who-wins-ai-india](sources/db-who-wins-ai-india.md) — DB Research: India AI adoption thesis — 2026-11-23
 - [ai-repricing-software-signals](sources/ai-repricing-software-signals.md) — Pronto→physical-AI pivot + Qualtrics hung debt — 2026-11-24
+- [health-insurance-docket-2026](sources/health-insurance-docket-2026.md) — Greg's health-insurance docket: 2,906 Reddit posts + IRDAI/NITI stats — 2026-12-04
 
 ## Concepts
 - [llm-wiki](concepts/llm-wiki.md)
@@ -28,6 +29,7 @@ Last touched: 2026-11-22 (LLM synthetic consumers SSR paper)
 - [weight-space-programming](concepts/weight-space-programming.md)
 - [synthetic-consumers](concepts/synthetic-consumers.md)
 - [india-ai-adoption](concepts/india-ai-adoption.md)
+- [india-health-insurance](concepts/india-health-insurance.md)
 
 ## Entities
 - [andrej-karpathy](entities/andrej-karpathy.md)
